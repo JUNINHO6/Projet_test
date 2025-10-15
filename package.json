@@ -1,0 +1,31 @@
+{
+  "name": "tp_github",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:custom": "node testEcommerce.js",
+    "test:all": "npm test && npm run test:custom",
+    "example": "node example.js",
+    "lint": "node -c src/ecommerce.js && node -c testEcommerce.js && node -c example.js",
+    "ci": "npm run lint && npm run test:all"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Santoudllo/Tp_github.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Santoudllo/Tp_github/issues"
+  },
+  "homepage": "https://github.com/Santoudllo/Tp_github#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
